@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javengers Academy - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="logo-section">
+                <h1 class="academy-logo">JAVENGERS ACADEMY</h1>
+                <span class="tagline">Where Coders Become Heroes</span>
+            </div>
+            <div class="header-actions">
+                <button class="profile-btn" id="profileBtn">
+                    <i class="fas fa-user-circle"></i>
+                    <span>Profile</span>
+                </button>
+                <button class="logout-btn shield-btn" onclick="window.location.href='index.html'">
+                    <div class="shield-design">
+                        <div class="shield-star">★</div>
+                    </div>
+                </button>
+            </div>
+        </header>
+
+        <!-- Profile Pop-up -->
+        <div class="profile-popup" id="profilePopup">
+            <div class="popup-content">
+                <div class="popup-header">
+                    <h3>Hero Profile</h3>
+                    <button class="close-btn" id="closeProfile">&times;</button>
+                </div>
+                <div class="popup-body">
+                    <div class="profile-options">
+                        <button class="option-btn" data-section="assignments">
+                            <i class="fas fa-tasks"></i>
+                            <span>Assignments</span>
+                        </button>
+                        <button class="option-btn" data-section="tests">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Tests</span>
+                        </button>
+                        <button class="option-btn" data-section="books">
+                            <i class="fas fa-book"></i>
+                            <span>Books</span>
+                        </button>
+                        <button class="option-btn" data-section="contact">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact Us</span>
+                        </button>
+                        <button class="option-btn" data-section="chat">
+                            <i class="fas fa-comments"></i>
+                            <span>Chat Us</span>
+                        </button>
+                        <button class="option-btn" data-section="extra">
+                            <i class="fas fa-cog"></i>
+                            <span>Extra Options</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Welcome Banner -->
+        <div class="welcome-banner">
+            <h1 class="welcome-text">Welcome back, Warrior! Ready to Assemble Today?</h1>
+            <div class="sparkles"></div>
+        </div>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Navigation Tabs -->
+            <nav class="dashboard-nav">
+                <button class="nav-tab active" data-tab="courses">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Courses</span>
+                </button>
+                <button class="nav-tab" data-tab="progress">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Progress</span>
+                </button>
+                <button class="nav-tab" data-tab="hero-week">
+                    <i class="fas fa-trophy"></i>
+                    <span>Hero of the Week</span>
+                </button>
+                <button class="nav-tab" data-tab="java-course">
+                    <i class="fab fa-java"></i>
+                    <span>Java Course</span>
+                </button>
+            </nav>
+
+            <!-- Content Sections -->
+            <div class="content-container">
+                <!-- Courses Section -->
+                <section class="content-section active" id="courses">
+                    <h2 class="section-title">Available Courses</h2>
+                    <div class="courses-grid">
+                        <!-- Java Programming Course -->
+                        <div class="course-card" data-course="java">
+                            <div class="course-header">
+                                <div class="course-icon java-icon">
+                                    <i class="fab fa-java"></i>
+                                </div>
+                                <h3>Java Programming</h3>
+                                <p class="course-description">Master the art of Java development</p>
+                            </div>
+                            <div class="course-topics">
+                                <div class="topic-item">OOP Concepts</div>
+                                <div class="topic-item">Exception Handling</div>
+                                <div class="topic-item">Collections Framework</div>
+                                <div class="topic-item">Multithreading</div>
+                                <div class="topic-item">JDBC</div>
+                                <div class="topic-item">JavaFX</div>
+                            </div>
+                            <button class="enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <!-- Python Programming Course -->
+                        <div class="course-card" data-course="python">
+                            <div class="course-header">
+                                <div class="course-icon python-icon">
+                                    <i class="fab fa-python"></i>
+                                </div>
+                                <h3>Python Programming</h3>
+                                <p class="course-description">Unleash the power of Python</p>
+                            </div>
+                            <div class="course-topics">
+                                <div class="topic-item">Data Types & Variables</div>
+                                <div class="topic-item">Functions & Modules</div>
+                                <div class="topic-item">File Handling</div>
+                                <div class="topic-item">OOP in Python</div>
+                                <div class="topic-item">NumPy & Pandas</div>
+                                <div class="topic-item">Flask Framework</div>
+                            </div>
+                            <button class="enroll-btn">
+                                <span>Enroll Now</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+
+                        <!-- C Programming Course -->
+                        <div class="course-card coming-soon" data-course="c">
+                            <div class="course-header">
+                                <div class="course-icon c-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h3>C Programming</h3>
+                                <p class="course-description">Foundation of programming</p>
+                            </div>
+                            <div class="coming-soon-content">
+                                <div class="coming-soon-text">
+                                    <h4>Upcoming Courses</h4>
+                                    <p>Stay Tuned!</p>
+                                </div>
+                                <div class="coming-soon-animation">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Progress Section -->
+                <section class="content-section" id="progress">
+                    <h2 class="section-title animated-title">Warrior's Legendary Progress</h2>
+                    <div class="progress-container">
+                        <div class="progress-left">
+                            <div class="user-photo-frame">
+                                <img src="https://i.postimg.cc/Hs8PykrV/picofme.png" alt="Winky's Photo" class="user-photo">
+                                <div class="photo-glow"></div>
+                            </div>
+                        </div>
+                        <div class="progress-right">
+                            <div class="progress-item">
+                                <div class="progress-header">
+                                    <h4>Technical Skills</h4>
+                                    <span class="progress-percentage">85%</span>
+                                </div>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar technical" data-progress="85"></div>
+                                </div>
+                                <p class="progress-caption">Mastering the technical foundations...</p>
+                            </div>
+
+                            <div class="progress-item">
+                                <div class="progress-header">
+                                    <h4>Coding Skills</h4>
+                                    <span class="progress-percentage">92%</span>
+                                </div>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar coding" data-progress="92"></div>
+                                </div>
+                                <p class="progress-caption">Sharpening my coding claws...</p>
+                            </div>
+
+                            <div class="progress-item">
+                                <div class="progress-header">
+                                    <h4>Theoretical Skills</h4>
+                                    <span class="progress-percentage">78%</span>
+                                </div>
+                                <div class="progress-bar-container">
+                                    <div class="progress-bar theoretical" data-progress="78"></div>
+                                </div>
+                                <p class="progress-caption">Building theoretical knowledge base...</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Hero of the Week Section -->
+                <section class="content-section" id="hero-week">
+                    <h2 class="section-title">Hero of the Week</h2>
+                    <div class="hero-week-container">
+                        <div class="hero-card">
+                            <div class="hero-photo-container">
+                                <img src="https://i.postimg.cc/Hs8PykrV/picofme.png" alt="Hero of the Week" class="hero-photo">
+                                <div class="hero-badge">
+                                    <i class="fas fa-crown"></i>
+                                </div>
+                            </div>
+                            <div class="hero-info">
+                                <h3>Warrior</h3>
+                                <p class="hero-title">Hero of the Week – Warrior</p>
+                                <div class="hero-stats">
+                                    <div class="stat">
+                                        <span class="stat-number">15</span>
+                                        <span class="stat-label">Projects</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">98%</span>
+                                        <span class="stat-label">Score</span>
+                                    </div>
+                                    <div class="stat">
+                                        <span class="stat-number">42</span>
+                                        <span class="stat-label">Hours</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Java Course Dedicated Section -->
+                <section class="content-section" id="java-course">
+                    <h2 class="section-title">Java Programming Course</h2>
+                    <div class="java-course-container">
+                        <div class="course-intro">
+                            <div class="course-icon-large java-icon">
+                                <i class="fab fa-java"></i>
+                            </div>
+                            <h3>Master Java Development</h3>
+                            <p>Comprehensive Java programming course designed to transform you into a coding hero</p>
+                        </div>
+                        
+                        <div class="topics-grid">
+                            <div class="topic-card">
+                                <div class="topic-icon">
+                                    <i class="fas fa-cube"></i>
+                                </div>
+                                <h4>OOP Concepts</h4>
+                                <p>Master Object-Oriented Programming principles</p>
+                            </div>
+                            
+                            <div class="topic-card">
+                                <div class="topic-icon">
+                                    <i class="fas fa-exclamation-triangle"></i>
+                                </div>
+                                <h4>Exception Handling</h4>
+                                <p>Learn robust error handling techniques</p>
+                            </div>
+                            
+                            <div class="topic-card">
+                                <div class="topic-icon">
+                                    <i class="fas fa-layer-group"></i>
+                                </div>
+                                <h4>Collections Framework</h4>
+                                <p>Explore Java's powerful data structures</p>
+                            </div>
+                            
+                            <div class="topic-card">
+                                <div class="topic-icon">
+                                    <i class="fas fa-tasks"></i>
+                                </div>
+                                <h4>Multithreading</h4>
+                                <p>Concurrent programming and thread management</p>
+                            </div>
+                            
+                            <div class="topic-card">
+                                <div class="topic-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <h4>JDBC</h4>
+                                <p>Database connectivity and operations</p>
+                            </div>
+                            
+                            <div class="topic-card">
+                                <div class="topic-icon">
+                                    <i class="fas fa-desktop"></i>
+                                </div>
+                                <h4>JavaFX</h4>
+                                <p>Modern desktop application development</p>
+                            </div>
+                        </div>
+                        
+                        <div class="course-actions">
+                            <button class="start-course-btn">
+                                <span>Start Learning</span>
+                                <i class="fas fa-play"></i>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

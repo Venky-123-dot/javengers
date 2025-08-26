@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javengers Academy - Hero Access</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero-container">
+        <!-- Background Elements -->
+        <div class="background-assets">
+            <div class="thor-hammer"></div>
+            <div class="captain-shield"></div>
+            <div class="panther-paw"></div>
+            <div class="spider-web"></div>
+            <div class="stars"></div>
+        </div>
+
+        <!-- Main Hero Section -->
+        <div class="hero-section">
+            <!-- Left Column: Headline + Quotes -->
+            <div class="left-column">
+                <div class="headline-zone">
+                    <h1 class="main-headline">JOIN THE JAVENGERS ACADEMY</h1>
+                    <h2 class="sub-headline">WHERE CODERS BECOME HEROES!</h2>
+                </div>
+                
+                <div class="quotes-carousel">
+                    <div class="quote-container">
+                        <div class="hero-portrait iron-man"></div>
+                        <div class="quote-text">
+                            <p>"Sometimes you gotta run before you can walk." - Tony Stark</p>
+                        </div>
+                    </div>
+                    <div class="quote-container">
+                        <div class="hero-portrait captain-america"></div>
+                        <div class="quote-text">
+                            <p>"I can do this all day." - Steve Rogers</p>
+                        </div>
+                    </div>
+                    <div class="quote-container">
+                        <div class="hero-portrait thor"></div>
+                        <div class="quote-text">
+                            <p>"A wise king never seeks out war, but must always be ready for it." - Thor</p>
+                        </div>
+                    </div>
+                    <div class="quote-container">
+                        <div class="hero-portrait black-widow"></div>
+                        <div class="quote-text">
+                            <p>"I've got red in my ledger. I'd like to wipe it out." - Natasha Romanoff</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column: Login Box -->
+            <div class="right-column">
+                <div class="login-box">
+                    <h3 class="login-title">HERO ACCESS</h3>
+                    
+                    <form class="hero-form" id="heroForm">
+                        <div class="input-group">
+                            <label for="heroUsername">Hero Username</label>
+                            <input type="text" id="heroUsername" name="heroUsername" placeholder="Enter your hero name" required>
+                        </div>
+                        
+                        <div class="input-group">
+                            <label for="secretIdentity">Secret Identity</label>
+                            <input type="password" id="secretIdentity" name="secretIdentity" placeholder="Your secret identity" required>
+                        </div>
+                        
+                        <div class="captcha-section">
+                            <p class="captcha-question">Prove you're a real Avenger: Who wields the Hammer?</p>
+                            <div class="captcha-options">
+                                <label class="captcha-option">
+                                    <input type="radio" name="captcha" value="thor" required>
+                                    <span>Thor</span>
+                                </label>
+                                <label class="captcha-option">
+                                    <input type="radio" name="captcha" value="ironman">
+                                    <span>Iron Man</span>
+                                </label>
+                                <label class="captcha-option">
+                                    <input type="radio" name="captcha" value="spiderman">
+                                    <span>Spider-Man</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="assemble-btn">ASSEMBLE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
